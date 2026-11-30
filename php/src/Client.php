@@ -34,7 +34,7 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'headers' => ['type' => 'array', 'required' => true],
+        'headers' => ['type' => 'array', 'required' => false],
         'rows' => ['type' => 'array', 'required' => true],
         'alignment' => ['type' => 'string', 'required' => false]
     ];
