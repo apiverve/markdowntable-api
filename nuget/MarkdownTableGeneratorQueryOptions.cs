@@ -11,13 +11,13 @@ namespace APIVerve.API.MarkdownTableGenerator
     public class MarkdownTableGeneratorQueryOptions
     {
         /// <summary>
-        /// Array of column header names
+        /// Array of column header names. Required when rows are arrays; with object rows it picks and orders the columns, and when omitted the headers come from the objects' keys
         /// </summary>
         [JsonProperty("headers")]
-        public List<string> Headers { get; set; }
+        public List<string>? Headers { get; set; }
 
         /// <summary>
-        /// Array of row arrays containing cell values
+        /// Array of row arrays, or an array of objects such as an API or database result (headers derived from the keys when omitted)
         /// </summary>
         [JsonProperty("rows")]
         public object Rows { get; set; }

@@ -67,7 +67,7 @@ namespace APIVerve.API.MarkdownTableGenerator
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "headers", new ValidationRule { Type = "array", Required = true } },
+            { "headers", new ValidationRule { Type = "array", Required = false } },
             { "rows", new ValidationRule { Type = "array", Required = true } },
             { "alignment", new ValidationRule { Type = "string", Required = false } }
         };
