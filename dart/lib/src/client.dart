@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/markdowntable?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [headers] (required) - Array of column header names
-/// * [rows] (required) - Array of row arrays containing cell values
+/// * [headers] - Array of column header names. Required when rows are arrays; with object rows it picks and orders the columns, and when omitted the headers come from the objects' keys
+/// * [rows] (required) - Array of row arrays, or an array of objects such as an API or database result (headers derived from the keys when omitted)
 /// * [alignment] - Column alignment: left, center, right, or array of alignments per column
 class MarkdowntableClient {
   final String apiKey;
@@ -59,7 +59,7 @@ class MarkdowntableClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'headers': ValidationRule(type: 'array', required: true),
+    'headers': ValidationRule(type: 'array', required: false),
     'rows': ValidationRule(type: 'array', required: true),
     'alignment': ValidationRule(type: 'string', required: false),
   };

@@ -83,18 +83,18 @@ class MarkdowntableData {
 }
 
 class MarkdowntableRequest {
-  List<String> headers;
+  List<String>? headers;
   List<List<String>> rows;
   String? alignment;
 
   MarkdowntableRequest({
-    required this.headers,
+    this.headers,
     required this.rows,
     this.alignment,
   });
 
   Map<String, dynamic> toJson() => {
-      'headers': headers,
+      if (headers != null) 'headers': headers,
       'rows': rows,
       if (alignment != null) 'alignment': alignment,
     };
