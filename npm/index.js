@@ -30,7 +30,7 @@ class markdowntableWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/markdowntable';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"headers":{"type":"array","required":true},"rows":{"type":"array","required":true},"alignment":{"type":"string","required":false,"default":"left"}};
+        this.validationRules = {"headers":{"type":"array","required":false},"rows":{"type":"array","required":true},"alignment":{"type":"string","required":false,"default":"left"}};
     }
 
     /**
