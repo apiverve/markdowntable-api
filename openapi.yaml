@@ -75,17 +75,22 @@ paths:
               properties:
                 headers:
                   type: string
-                  description: Array of column header names
+                  description: >-
+                    Array of column header names. Required when rows are arrays;
+                    with object rows it picks and orders the columns, and when
+                    omitted the headers come from the objects' keys
                 rows:
                   type: string
-                  description: Array of row arrays containing cell values
+                  description: >-
+                    Array of row arrays, or an array of objects such as an API
+                    or database result (headers derived from the keys when
+                    omitted)
                 alignment:
                   type: string
                   description: >-
                     Column alignment: left, center, right, or array of
                     alignments per column
               required:
-                - headers
                 - rows
 components:
   securitySchemes:
