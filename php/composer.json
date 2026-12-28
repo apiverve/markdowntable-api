@@ -1,7 +1,7 @@
 {
     "name": "apiverve/markdowntable",
     "description": "Markdown Table Generator converts structured data into properly formatted markdown tables with customizable column alignment.",
-    "version": "1.2.8",
+    "version": "1.2.9",
     "type": "library",
     "license": "MIT",
     "authors": [
